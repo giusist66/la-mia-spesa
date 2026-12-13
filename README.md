@@ -4,11 +4,11 @@ Un diario personale per organizzare la lista della spesa, registrare gli acquist
 
 ## Lista della spesa
 
-Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Se manca, premi «Nuovo prodotto». Indica la quantità e aggiungilo alla lista. Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
+Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Per aggiungere un alimento o qualsiasi altro articolo non presente nel catalogo, scrivi il nome nella casella di ricerca e premi «+ Nuovo prodotto». Il prodotto viene salvato nel catalogo anche per le spese future. Indica la quantità e premi «Aggiungi alla lista». Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
 
 ## Faccio la spesa
 
-Scegli il negozio una sola volta, ad esempio DOK, e spunta soltanto ciò che compri. Puoi nascondere gli acquistati. Inserisci facoltativamente prezzo per confezione, marca, formato e prezzo unitario, anche a casa leggendo lo scontrino. Il totale considera i prezzi inseriti e le eventuali spese di spedizione. Con «Concludi la spesa» archivi gli acquistati del negozio selezionato: le uova non trovate, ad esempio, restano nella lista. Se cambi negozio prima di concludere, gli acquisti già spuntati restano in sospeso presso il negozio precedente.
+Scegli il negozio una sola volta, ad esempio DOK, e spunta ciò che metti nel carrello. La spunta non conferma l’acquisto. Puoi inserire prezzi, marca, formato e prezzo unitario anche a casa, leggendo lo scontrino. Premi «Concludi la spesa» per confermare e archiviare soltanto i prodotti spuntati del negozio attuale. Tutti gli altri rimangono nella lista generale. Se cambi negozio con prodotti spuntati, scegli: «Concludi la spesa» per archiviare e passare al nuovo negozio; «Mantieni in sospeso» per conservare spunte e prezzi; «Annulla la spesa in corso» per azzerare le spunte e i dati non archiviati di quel negozio; oppure «Resta nel negozio attuale». I prodotti in sospeso restano visibili nella lista generale, ma non sono selezionabili in un altro negozio finché non li liberi annullando la spunta o la spesa precedente. I prezzi entrano nel confronto soltanto dopo la conferma.
 
 ## Confronto prezzi
 
@@ -28,11 +28,11 @@ Dalla lista o dallo storico premi «Condividi PDF». Se il dispositivo supporta 
 
 ## Impostazioni e backup
 
-Premi «Condividi backup JSON» e conserva il file in una posizione privata, per esempio Google Drive o File. Include lista, acquisti in sospeso, catalogo, venditori e storico. La data dell’ultima esportazione non conferma il salvataggio su Drive. Per recuperare i dati seleziona il file JSON nella funzione di ripristino: il ripristino sostituisce i dati attuali, quindi esporta prima una copia.
+Premi «Condividi backup JSON» e conserva il file in una posizione privata, per esempio Google Drive o File. Include lista, acquisti in sospeso, catalogo, venditori e storico. I dati vengono salvati sul dispositivo: fai backup regolari per evitare di perdere lista, storico e prezzi. La data dell’ultima esportazione non conferma il salvataggio su Drive. Per recuperare i dati seleziona il file JSON nella funzione di ripristino: il ripristino sostituisce i dati attuali, quindi esporta prima una copia.
 
-## Privacy e uso offline
+## Uso offline
 
-I dati sono salvati localmente nel browser o nell’app installata, non nel repository GitHub. Non caricare i backup sul repository pubblico. Non esiste sincronizzazione automatica tra dispositivi. Dopo il primo caricamento online e il completamento della cache, l’app può funzionare offline. La cancellazione dei dati del browser può comportare la perdita dei dati: fai backup regolari.
+Dopo il primo caricamento online e il completamento della cache, l’app può funzionare offline.
 
 ## Installazione su iPhone
 
