@@ -8,7 +8,7 @@ Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. P
 
 ## Faccio la spesa
 
-Scegli il negozio una sola volta, ad esempio DOK, e spunta ciò che metti nel carrello. La spunta non conferma l’acquisto. Puoi inserire prezzi, marca, formato e prezzo unitario anche a casa, leggendo lo scontrino. Premi «Concludi la spesa» per confermare e archiviare soltanto i prodotti spuntati del negozio attuale. Tutti gli altri rimangono nella lista generale. Se cambi negozio con prodotti spuntati, scegli: «Concludi la spesa» per archiviare e passare al nuovo negozio; «Mantieni in sospeso» per conservare spunte e prezzi; «Annulla la spesa in corso» per azzerare le spunte e i dati non archiviati di quel negozio; oppure «Resta nel negozio attuale». I prodotti in sospeso restano visibili nella lista generale, ma non sono selezionabili in un altro negozio finché non li liberi annullando la spunta o la spesa precedente. I prezzi entrano nel confronto soltanto dopo la conferma.
+Scegli il negozio una sola volta: digita almeno due lettere (ad esempio «do» per DOK) e seleziona il venditore dai suggerimenti. I risultati sono in ordine alfabetico, con precedenza ai nomi che iniziano con le lettere digitate. Puoi anche usare il menu a tendina. Spunta ciò che metti nel carrello. La spunta non conferma l’acquisto. Puoi inserire prezzi, marca, formato e prezzo unitario anche a casa, leggendo lo scontrino. Premi «Concludi la spesa» per confermare e archiviare soltanto i prodotti spuntati del negozio attuale. Tutti gli altri rimangono nella lista generale. Se cambi negozio con prodotti spuntati, scegli: «Concludi la spesa» per archiviare e passare al nuovo negozio; «Mantieni in sospeso» per conservare spunte e prezzi; «Annulla la spesa in corso» per azzerare le spunte e i dati non archiviati di quel negozio; oppure «Resta nel negozio attuale». I prodotti in sospeso restano visibili nella lista generale, ma non sono selezionabili in un altro negozio finché non li liberi annullando la spunta o la spesa precedente. I prezzi entrano nel confronto soltanto dopo la conferma.
 
 ## Confronto prezzi
 
@@ -16,11 +16,11 @@ Cerca un prodotto per vedere gli ultimi prezzi registrati per venditore, marca e
 
 ## Le mie spese
 
-Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo personalizzato. Filtra per venditore e tipo di negozio. Visualizza i totali complessivi e per venditore. Puoi modificare o eliminare una registrazione. Gli acquisti senza prezzo non contribuiscono al totale del prezzo dei prodotti.
+Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo personalizzato. Filtra per venditore e tipo di negozio. Per trovare un venditore, digita almeno due lettere e selezionalo dai suggerimenti, oppure usa il menu a tendina. Visualizza i totali complessivi e per venditore. Puoi modificare o eliminare una registrazione. Gli acquisti senza prezzo non contribuiscono al totale del prezzo dei prodotti.
 
 ## Prodotti e venditori
 
-Gestisci il catalogo: cerca, aggiungi, rinomina o elimina le voci non utilizzate nella lista o nello storico. Puoi indicare un venditore abituale facoltativo e distinguere i negozi online.
+Gestisci il catalogo: cerca, aggiungi, rinomina o elimina le voci non utilizzate nella lista o nello storico. Puoi indicare un venditore abituale facoltativo e distinguere i negozi online. Quando aggiungi un prodotto, cerca il venditore abituale digitando almeno due lettere e selezionandolo dai suggerimenti, oppure usa il menu a tendina.
 
 ## Condividi PDF
 
