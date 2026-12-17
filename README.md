@@ -1,12 +1,16 @@
 # La mia spesa
 
-Versione 11
+Versione 12
 
 Un diario personale per organizzare la lista della spesa, registrare gli acquisti e confrontare i prezzi.
 
 ## Lista della spesa
 
 Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Per aggiungere un alimento o qualsiasi altro articolo non presente nel catalogo, scrivi il nome nella casella di ricerca e premi «+ Nuovo prodotto». Il prodotto viene salvato nel catalogo anche per le spese future. Un messaggio conferma il salvataggio. Indica la quantità. Se necessario, spunta «Specifica unità di misura (facoltativo)» e scegli g, kg, ml, l o confezioni. Senza unità, la quantità indica il numero di pezzi. Premi «Aggiungi alla lista». Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
+
+### Dettatura della lista (facoltativa)
+
+Premi «Detta la lista della spesa», tocca il campo di testo e usa il microfono della tastiera dell’iPhone. Separa i prodotti con virgole o nuove righe, ad esempio: due etti di prosciutto, mezzo chilo di pane, tre pacchi di pasta, burro. Puoi anche digitare il testo manualmente. Elabora la lista, controlla e correggi i nomi, le quantità e le unità proposte prima di confermare. Verifica in particolare i prodotti nuovi e le espressioni ambigue. La dettatura dipende dalla tastiera e dalle impostazioni del dispositivo; il testo viene elaborato dall’app localmente. L’inserimento manuale resta disponibile.
 
 ## Faccio la spesa
 
@@ -34,7 +38,11 @@ Cerca un prodotto per vedere gli ultimi prezzi registrati per venditore, marca e
 
 ## Le mie spese
 
-Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo personalizzato. Filtra per venditore e tipo di negozio. Per trovare un venditore, digita almeno due lettere e selezionalo dai suggerimenti, oppure usa il menu a tendina. Visualizza i totali complessivi e per venditore. Puoi modificare o eliminare una registrazione. Le quantità riportano anche l’unità di misura, se specificata. Gli acquisti senza prezzo non contribuiscono al totale del prezzo dei prodotti.
+Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo personalizzato. Filtra per venditore e tipo di negozio. Per trovare un venditore, digita almeno due lettere e selezionalo dai suggerimenti, oppure usa il menu a tendina. Visualizza i totali complessivi e per venditore. Lo storico è raggruppato per giorno, dal più recente, con subtotali per venditore. Tocca una data per espandere o richiudere i dettagli. Puoi modificare o eliminare una singola registrazione.
+
+Per cancellare più acquisti, imposta i filtri desiderati e premi «Elimina risultati visualizzati». Per cancellare tutte le registrazioni, anche quelle escluse dai filtri, premi «Svuota tutto lo storico». Entrambe le operazioni richiedono due conferme e rimuovono anche i prezzi corrispondenti dal confronto. Lista, catalogo e venditori restano invariati. Esporta un backup JSON prima di cancellare i dati.
+
+ Le quantità riportano anche l’unità di misura, se specificata. Gli acquisti senza prezzo non contribuiscono al totale del prezzo dei prodotti.
 
 ## Prodotti e venditori
 
