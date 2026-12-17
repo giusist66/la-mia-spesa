@@ -4,11 +4,23 @@ Un diario personale per organizzare la lista della spesa, registrare gli acquist
 
 ## Lista della spesa
 
-Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Per aggiungere un alimento o qualsiasi altro articolo non presente nel catalogo, scrivi il nome nella casella di ricerca e premi «+ Nuovo prodotto». Il prodotto viene salvato nel catalogo anche per le spese future. Indica la quantità e premi «Aggiungi alla lista». Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
+Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Per aggiungere un alimento o qualsiasi altro articolo non presente nel catalogo, scrivi il nome nella casella di ricerca e premi «+ Nuovo prodotto». Il prodotto viene salvato nel catalogo anche per le spese future. Un messaggio conferma il salvataggio. Indica la quantità e premi «Aggiungi alla lista». Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
 
 ## Faccio la spesa
 
 Scegli il negozio una sola volta: digita almeno due lettere (ad esempio «do» per DOK) e seleziona il venditore dai suggerimenti. I risultati sono in ordine alfabetico, con precedenza ai nomi che iniziano con le lettere digitate. Puoi anche usare il menu a tendina. Spunta ciò che metti nel carrello. La spunta non conferma l’acquisto. Puoi inserire prezzi, marca, formato e prezzo unitario anche a casa, leggendo lo scontrino. Premi «Concludi la spesa» per confermare e archiviare soltanto i prodotti spuntati del negozio attuale. Tutti gli altri rimangono nella lista generale. Se cambi negozio con prodotti spuntati, scegli: «Concludi la spesa» per archiviare e passare al nuovo negozio; «Mantieni in sospeso» per conservare spunte e prezzi; «Annulla la spesa in corso» per azzerare le spunte e i dati non archiviati di quel negozio; oppure «Resta nel negozio attuale». I prodotti in sospeso restano visibili nella lista generale, ma non sono selezionabili in un altro negozio finché non li liberi annullando la spunta o la spesa precedente. I prezzi entrano nel confronto soltanto dopo la conferma.
+
+### Confezioni multiple
+
+Se acquisti due confezioni di dentifricio, ciascuna contenente tre pezzi e dal costo di 6 €, inserisci:
+
+- Quantità: 2 (numero di confezioni acquistate).
+- Prezzo per confezione / unità: 6 €.
+- Peso / volume / numero di pezzi per confezione: 3.
+- Unità: pz.
+- Lascia vuoti il prezzo di riferimento manuale e il relativo riferimento per il calcolo automatico.
+
+Il totale sarà 12 € per sei pezzi, con un prezzo di riferimento di 2 €/pz. Per un pezzo singolo, inserisci 1 come formato e pz come unità, così potrai confrontare i prezzi.
 
 ## Confronto prezzi
 
@@ -21,6 +33,8 @@ Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo 
 ## Prodotti e venditori
 
 Gestisci il catalogo: cerca, aggiungi, rinomina o elimina le voci non utilizzate nella lista o nello storico. Puoi indicare un venditore abituale facoltativo e distinguere i negozi online. Quando aggiungi un prodotto, cerca il venditore abituale digitando almeno due lettere e selezionandolo dai suggerimenti, oppure usa il menu a tendina.
+
+L’archivio mostra fino a 100 risultati: usa la casella di ricerca per ritrovare anche i prodotti aggiunti di recente.
 
 ## Condividi PDF
 
