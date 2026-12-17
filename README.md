@@ -1,20 +1,26 @@
 # La mia spesa
 
+Versione 11
+
 Un diario personale per organizzare la lista della spesa, registrare gli acquisti e confrontare i prezzi.
 
 ## Lista della spesa
 
-Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Per aggiungere un alimento o qualsiasi altro articolo non presente nel catalogo, scrivi il nome nella casella di ricerca e premi «+ Nuovo prodotto». Il prodotto viene salvato nel catalogo anche per le spese future. Un messaggio conferma il salvataggio. Indica la quantità e premi «Aggiungi alla lista». Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
+Cerca un prodotto digitando almeno due lettere e selezionalo dai suggerimenti. Per aggiungere un alimento o qualsiasi altro articolo non presente nel catalogo, scrivi il nome nella casella di ricerca e premi «+ Nuovo prodotto». Il prodotto viene salvato nel catalogo anche per le spese future. Un messaggio conferma il salvataggio. Indica la quantità. Se necessario, spunta «Specifica unità di misura (facoltativo)» e scegli g, kg, ml, l o confezioni. Senza unità, la quantità indica il numero di pezzi. Premi «Aggiungi alla lista». Puoi cambiare la quantità o eliminare una voce. Non occorre scegliere un venditore.
 
 ## Faccio la spesa
 
 Scegli il negozio una sola volta: digita almeno due lettere (ad esempio «do» per DOK) e seleziona il venditore dai suggerimenti. I risultati sono in ordine alfabetico, con precedenza ai nomi che iniziano con le lettere digitate. Puoi anche usare il menu a tendina. Spunta ciò che metti nel carrello. La spunta non conferma l’acquisto. Puoi inserire prezzi, marca, formato e prezzo unitario anche a casa, leggendo lo scontrino. Premi «Concludi la spesa» per confermare e archiviare soltanto i prodotti spuntati del negozio attuale. Tutti gli altri rimangono nella lista generale. Se cambi negozio con prodotti spuntati, scegli: «Concludi la spesa» per archiviare e passare al nuovo negozio; «Mantieni in sospeso» per conservare spunte e prezzi; «Annulla la spesa in corso» per azzerare le spunte e i dati non archiviati di quel negozio; oppure «Resta nel negozio attuale». I prodotti in sospeso restano visibili nella lista generale, ma non sono selezionabili in un altro negozio finché non li liberi annullando la spunta o la spesa precedente. I prezzi entrano nel confronto soltanto dopo la conferma.
 
+### Prodotti sfusi
+
+Per acquistare 200 g di prosciutto a 25 €/kg, indica quantità 200 e unità g. Nella registrazione del prezzo usa il prezzo al kg: il totale sarà 5 €. Puoi correggere la quantità effettivamente acquistata prima di salvare. Per i liquidi il calcolo funziona analogamente con ml e l.
+
 ### Confezioni multiple
 
 Se acquisti due confezioni di dentifricio, ciascuna contenente tre pezzi e dal costo di 6 €, inserisci:
 
-- Quantità: 2 (numero di confezioni acquistate).
+- Quantità: 2 (numero di confezioni acquistate); puoi specificare confezioni come unità facoltativa.
 - Prezzo per confezione / unità: 6 €.
 - Peso / volume / numero di pezzi per confezione: 3.
 - Unità: pz.
@@ -28,7 +34,7 @@ Cerca un prodotto per vedere gli ultimi prezzi registrati per venditore, marca e
 
 ## Le mie spese
 
-Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo personalizzato. Filtra per venditore e tipo di negozio. Per trovare un venditore, digita almeno due lettere e selezionalo dai suggerimenti, oppure usa il menu a tendina. Visualizza i totali complessivi e per venditore. Puoi modificare o eliminare una registrazione. Gli acquisti senza prezzo non contribuiscono al totale del prezzo dei prodotti.
+Consulta gli acquisti archiviati per giorno, settimana, mese, anno o intervallo personalizzato. Filtra per venditore e tipo di negozio. Per trovare un venditore, digita almeno due lettere e selezionalo dai suggerimenti, oppure usa il menu a tendina. Visualizza i totali complessivi e per venditore. Puoi modificare o eliminare una registrazione. Le quantità riportano anche l’unità di misura, se specificata. Gli acquisti senza prezzo non contribuiscono al totale del prezzo dei prodotti.
 
 ## Prodotti e venditori
 
@@ -38,7 +44,7 @@ L’archivio mostra fino a 100 risultati: usa la casella di ricerca per ritrovar
 
 ## Condividi PDF
 
-Dalla lista o dallo storico premi «Condividi PDF». Se il dispositivo supporta la condivisione di file, scegli WhatsApp, email, File o Drive tra le destinazioni disponibili; altrimenti il PDF viene scaricato. Nello storico il PDF segue i filtri selezionati.
+Dalla lista o dallo storico premi «Condividi PDF». Se il dispositivo supporta la condivisione di file, scegli WhatsApp, email, File o Drive tra le destinazioni disponibili; altrimenti il PDF viene scaricato. Nello storico il PDF segue i filtri selezionati. Le quantità includono le eventuali unità di misura anche nella lista condivisa.
 
 ## Impostazioni e backup
 
